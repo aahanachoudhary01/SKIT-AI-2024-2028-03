@@ -3,7 +3,7 @@
 **CivicAI** is a real-time, full-stack web platform built to bridge the communication gap between citizens and local municipal authorities for reporting and tracking daily civic issues.
 
 🚀 **Live Demo:** [https://civicai-app-af2ee.web.app](https://civicai-app-af2ee.web.app)  
-💻 **GitHub Repository:** [https://github.com/aahanachoudhary01/civicai](https://github.com/aahanachoudhary01/civicai)
+💻 **GitHub Repository:** (https://github.com/aahanachoudhary01/SKIT-AI-2024-2028-03)
 
 ---
 
